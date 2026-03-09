@@ -49,10 +49,10 @@ function Header({ onOrderClick, onOrdersClick, cartCount = 0, user, profile }) {
     return (
         <header className="fixed top-0 left-0 right-0 z-50">
             {/* Top utility bar — BurgerLab style */}
-            <div className="bg-accent-orange/90 backdrop-blur-sm text-white text-xs font-semibold tracking-wide">
-                <div className="container-custom flex justify-between items-center py-1.5">
-                    <div className="flex items-center gap-4">
-                        <a href="#contact" className="flex items-center gap-1 hover:text-white/80 transition-colors">
+            <div className="bg-accent-orange/90 backdrop-blur-sm text-white text-[10px] sm:text-xs font-semibold tracking-wide">
+                <div className="container-custom flex justify-between items-center py-1 md:py-1.5">
+                    <div className="flex items-center gap-2 sm:gap-4">
+                        <a href="https://www.google.com/maps/search/?api=1&query=R3V4%2BX2F,+Karachi+Cantonment,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 hover:text-white/80 transition-colors">
                             <span>📍</span>
                             <span className="hidden sm:inline">Find Us</span>
                         </a>
@@ -80,7 +80,7 @@ function Header({ onOrderClick, onOrdersClick, cartCount = 0, user, profile }) {
                         {/* Logo */}
                         <button
                             onClick={() => scrollToSection('home')}
-                            className="text-xl md:text-2xl font-extrabold font-outfit relative group"
+                            className="text-lg md:text-2xl font-extrabold font-outfit relative group"
                         >
                             <span className="text-white">BEEF</span>
                             <span className="text-accent-orange ml-1 transition-all duration-300 group-hover:text-accent-red inline-block group-hover:rotate-3 group-hover:scale-110">

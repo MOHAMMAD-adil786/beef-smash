@@ -54,7 +54,7 @@ function Hero({ onOrderClick }) {
     const slide = slides[activeSlide]
 
     return (
-        <section id="home" className="min-h-screen flex flex-col relative overflow-hidden pt-[88px] bg-bg-primary">
+        <section id="home" className="min-h-[100svh] flex flex-col relative overflow-hidden pt-[88px] bg-bg-primary">
             {/* Ambient blobs */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
                 <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-accent-orange/8 rounded-full blur-[120px] animate-pulse-slow" />
@@ -83,7 +83,7 @@ function Hero({ onOrderClick }) {
                             </div>
 
                             {/* Giant headline */}
-                            <h1 className="text-[clamp(3.5rem,10vw,8rem)] leading-[0.9] mb-8 animate-fade-in-up">
+                            <h1 className="text-[clamp(2.5rem,10vw,8rem)] leading-[0.9] mb-6 sm:mb-8 animate-fade-in-up">
                                 <span className="block text-text-primary">{slide.title}</span>
                                 <span className="block text-gradient">{slide.titleAccent}</span>
                                 <span className="block text-text-primary">{slide.titleEnd}</span>

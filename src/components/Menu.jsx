@@ -92,12 +92,12 @@ function Menu({ onOrderClick, addToCart, onItemClick }) {
                     ${stickyRibbon ? 'sticky top-[72px] shadow-lg shadow-black/30' : ''}`}
             >
                 <div className="container-custom">
-                    <div className="flex overflow-x-auto no-scrollbar gap-1 py-2">
+                    <div className="flex overflow-x-auto no-scrollbar gap-1 py-2 snap-x snap-mandatory pr-6">
                         {categories.map((cat) => (
                             <button
                                 key={cat}
                                 onClick={() => selectCategory(cat)}
-                                className={`flex items-center gap-2 px-4 py-2.5 rounded-full font-semibold text-sm whitespace-nowrap flex-shrink-0 transition-all duration-200 border
+                                className={`flex items-center gap-2 px-4 py-2.5 rounded-full font-semibold text-sm whitespace-nowrap flex-shrink-0 transition-all duration-200 border snap-start scroll-mx-4
                                     ${activeCategory === cat
                                         ? 'bg-accent-orange border-accent-orange text-white shadow-lg shadow-accent-orange/20 scale-105'
                                         : 'bg-transparent border-white/10 text-text-muted hover:border-accent-orange/50 hover:text-white'
@@ -164,18 +164,18 @@ function Menu({ onOrderClick, addToCart, onItemClick }) {
                                         )}
 
                                         {/* Image */}
-                                        <div className="relative h-48 bg-gradient-to-br from-bg-secondary to-bg-primary overflow-hidden flex items-center justify-center">
+                                        <div className="relative h-32 sm:h-48 bg-gradient-to-br from-bg-secondary to-bg-primary overflow-hidden flex items-center justify-center">
                                             <div className="absolute inset-0 bg-accent-orange/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                                             <img
                                                 src={item.image}
                                                 alt={item.name}
-                                                className="h-40 w-auto object-contain transform transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1 drop-shadow-2xl"
+                                                className="h-28 sm:h-40 w-auto object-contain transform transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-1 drop-shadow-2xl"
                                                 onError={(e) => { e.target.style.opacity = '0.3' }}
                                             />
                                         </div>
 
                                         {/* Card body */}
-                                        <div className="p-5">
+                                        <div className="p-4 sm:p-5">
                                             <div className="flex justify-between items-start mb-2">
                                                 <h3 className="text-base font-bold text-text-primary group-hover:text-accent-orange transition-colors leading-tight flex-1 mr-2">
                                                     {item.name}
@@ -221,7 +221,7 @@ function Menu({ onOrderClick, addToCart, onItemClick }) {
                         <p className="text-text-secondary font-medium italic mb-8">
                             "Loved by customers for juicy beef patties and bold American smash flavor."
                         </p>
-                        <a href="#contact" className="btn btn-secondary text-base px-10 py-4">
+                        <a href="https://www.google.com/maps/search/?api=1&query=R3V4%2BX2F,+Karachi+Cantonment,+Karachi,+Pakistan" target="_blank" rel="noopener noreferrer" className="btn btn-secondary text-base px-10 py-4">
                             📍 Visit Beef Smash
                         </a>
                     </div>
